@@ -1,6 +1,7 @@
 # Write-a-Data-Science-Blog-Post
 
-
+### Blog 
+Here is the Medium blog post I have written: https://medium.com/@adhikari.rashila1111/by-rashila-adhikari-march-03-2026-5d0eefea79cb
 
 ### Project Motivation
 
